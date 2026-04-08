@@ -1,0 +1,28 @@
+﻿<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Профиль</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="profile">
+    <main class="container">
+      <h1>Профиль</h1>
+
+      <section class="card" id="meBox">Загрузка профиля...</section>
+
+      <form id="profileForm" class="card" enctype="multipart/form-data">
+        <label>Новый username <input name="username" /></label>
+        <label>Новый email <input name="email" type="email" /></label>
+        <label>Новый password <input name="password" type="password" /></label>
+        <label>Аватар <input name="avatar" type="file" accept="image/*" /></label>
+        <button type="submit">Обновить профиль</button>
+      </form>
+
+      <p id="message"></p>
+      <a href="index.html">← На главную</a>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

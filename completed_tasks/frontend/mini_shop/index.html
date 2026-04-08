@@ -1,0 +1,36 @@
+﻿<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Shop</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="panel">
+        <h1>Мини-магазин</h1>
+
+        <div class="controls">
+          <input id="searchInput" type="text" placeholder="Поиск товара" />
+          <select id="sortSelect">
+            <option value="default">Сортировка</option>
+            <option value="asc">Цена: по возрастанию</option>
+            <option value="desc">Цена: по убыванию</option>
+          </select>
+          <button id="clearCartBtn" class="danger">Очистить корзину</button>
+        </div>
+
+        <div id="products" class="products"></div>
+      </section>
+
+      <aside class="panel">
+        <h2>Корзина</h2>
+        <div id="cart" class="cart"></div>
+        <p class="total">Итого: <strong id="total">0 ₸</strong></p>
+      </aside>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>

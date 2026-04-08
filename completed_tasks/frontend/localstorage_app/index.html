@@ -1,0 +1,48 @@
+﻿<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LocalStorage Homework</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>LocalStorage: выполненные задания</h1>
+
+      <section class="card">
+        <h2>1) Счётчик посещений</h2>
+        <p id="visits" class="value">Загрузка...</p>
+      </section>
+
+      <section class="card">
+        <h2>2) Любимая цитата</h2>
+        <div class="row">
+          <input id="quoteInput" type="text" placeholder="Введите любимую цитату" />
+          <button id="saveQuoteBtn">Сохранить</button>
+          <button id="clearQuoteBtn" class="secondary">Очистить</button>
+        </div>
+        <p id="quoteText" class="value">Цитата пока не сохранена.</p>
+      </section>
+
+      <section class="card">
+        <h2>3) Мини-приложение «Заметки»</h2>
+        <div class="row">
+          <input id="noteInput" type="text" placeholder="Новая заметка" />
+          <button id="addNoteBtn">Добавить</button>
+        </div>
+        <ul id="notesList" class="notes"></ul>
+      </section>
+
+      <section class="card">
+        <h2>4) Переключатель темы</h2>
+        <div class="row">
+          <button data-theme="light" class="secondary">Светлая тема</button>
+          <button data-theme="dark" class="secondary">Тёмная тема</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>

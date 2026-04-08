@@ -1,0 +1,106 @@
+﻿:root {
+  --bg: #f8fafc;
+  --text: #0f172a;
+  --card: #ffffff;
+  --line: #d9e2ef;
+  --accent: #0d9488;
+  --danger: #dc2626;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(140deg, #dbeafe, #f8fafc 45%, #ecfeff);
+  color: var(--text);
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+.container {
+  width: min(900px, 92vw);
+  margin: 24px auto;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.nav a,
+a {
+  color: #0f766e;
+  font-weight: 600;
+}
+
+.card {
+  border: 1px solid var(--line);
+  background: var(--card);
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 12px;
+  display: grid;
+  gap: 8px;
+}
+
+label {
+  display: grid;
+  gap: 4px;
+  font-size: 14px;
+}
+
+input,
+textarea,
+button {
+  border-radius: 10px;
+  padding: 9px 11px;
+  border: 1px solid var(--line);
+  font-size: 14px;
+}
+
+textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+button {
+  width: fit-content;
+  border: 0;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  background: var(--accent);
+}
+
+.item {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+  padding: 10px;
+  margin-bottom: 8px;
+}
+
+.item h3 {
+  margin: 0 0 4px;
+}
+
+.item p {
+  margin: 4px 0;
+}
+
+.item .row {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.item .danger {
+  background: var(--danger);
+}
+
+#message {
+  min-height: 20px;
+  color: #2563eb;
+}

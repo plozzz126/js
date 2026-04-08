@@ -1,0 +1,12 @@
+﻿{
+  "name": "homework-node-objects",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "task1-5": "node tasks_part1.js",
+    "fs-tasks": "node fs_tasks.js",
+    "server-basic": "node server_basic.js",
+    "books-api": "node books_api.js"
+  }
+}
